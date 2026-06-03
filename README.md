@@ -352,9 +352,6 @@ Remember to:
 - Rebuild and redeploy your services after making these changes
 - Ensure both `withCredentials` and CORS settings match to enable successful Socket.IO connections
 
-## License
-
-This project is licensed under the ISC License.
 
 ## Author
 
